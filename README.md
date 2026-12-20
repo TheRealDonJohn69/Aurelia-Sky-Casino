@@ -17,8 +17,6 @@ Land on the bow, cross the pool bridge and take a seat at one of four tables. Fo
 
 ![The casino floor with Art Deco chandeliers, gaming tables and bar](Lobby.png)
 
-*Both images are Blender design renders. Lighting and furnishings can differ in game.*
-
 ## Before you fly
 
 This independent mod is for **single-player story mode**. It can change your character's cash balance. Back up your save on solid ground before testing. The **Practice** balance uses separate chips if the wallet cannot be verified. No real money is involved.
