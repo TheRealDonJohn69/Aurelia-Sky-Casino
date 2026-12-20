@@ -104,3 +104,5 @@ To remove the mod, save on solid ground, exit the game and move the three Meridi
 If something fails, [open an issue](https://github.com/TheRealDonJohn69/Aurelia-Sky-Casino/issues/new) with your game, VODKA, VISE and ViceHook versions, the first error and how to reproduce it. Please redact local paths and keep game archives, saves and full logs private.
 
 The package includes original music and local reconstruction data. Supply your own game and VODKA. Credits and license notices are in the full Windows ZIP. This is an independent fan project with no affiliation to Rockstar Games, Take-Two, VODKA, VISE or ViceHook.
+
+<!-- gtavimods-TUUJ -->
