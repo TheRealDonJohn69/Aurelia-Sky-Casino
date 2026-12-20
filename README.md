@@ -2,7 +2,7 @@
 
 **A twin-airship casino over Vice City** · GTA VI story mode · VODKA on Windows x64
 
-[Download the Windows installer ZIP](https://github.com/TheRealDonJohn69/Aurelia-Sky-Casino/releases/download/v1.0.0/Aurelia-Sky-Casino-1.0.0-Windows-x64.zip) · [Release notes](https://github.com/TheRealDonJohn69/Aurelia-Sky-Casino/releases/latest) · [Report a bug](https://github.com/TheRealDonJohn69/Aurelia-Sky-Casino/issues/new)
+[Download the Windows installer ZIP](https://github.com/TheRealDonJohn69/Aurelia-Sky-Casino/releases/download/v1.0.0/Aurelia-Sky-Casino-1.0.0-Windows-x64.zip) · [Installation](#install) · [Night gallery](#aurelia-after-dark) · [Release notes](https://github.com/TheRealDonJohn69/Aurelia-Sky-Casino/releases/latest) · [Report a bug](https://github.com/TheRealDonJohn69/Aurelia-Sky-Casino/issues/new)
 
 ![The ivory and teal Aurelia twin airship with a bow helipad, pool and two decks](Airship.png)
 
@@ -16,6 +16,24 @@ Land on the bow, cross the pool bridge and take a seat at one of four tables. Fo
 | 4 | High-stakes Hold'em | $2,000 to $10,000 buy-in, $50/$100 blinds |
 
 ![The casino floor with Art Deco chandeliers, gaming tables and bar](Lobby.png)
+
+## Aurelia after dark
+
+![Night render of Aurelia. The twin airships carry two lighted decks, a pool and a bow helipad.](NightFlight.png)
+
+| Pool deck | Casino entrance |
+| :---: | :---: |
+| ![The illuminated pool and diving board from above the bow](PoolDeck.png) | ![The bridge leads over the pool to the gold doors beneath the Sky Club marquee](Bridge.png) |
+
+### Top floor · Sky Club
+
+![The Sky Club dance floor with a compass inlay, curved timber ceiling, chandelier and DJ booth](SkyClub.png)
+
+| Sky Bar | Open-air terrace |
+| :---: | :---: |
+| ![The green and gold bar beneath the Aurelia crest on the upper deck](SkyBar.png) | ![A corner banquette, table and golden rails overlooking the stern](Terrace.png) |
+
+[Install Aurelia](#install) · [Table controls](#playing)
 
 ## Before you fly
 
