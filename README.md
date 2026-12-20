@@ -2,7 +2,7 @@
 
 **A twin-airship casino over Vice City** · GTA VI story mode · VODKA on Windows x64
 
-[Download the Windows installer ZIP](https://github.com/TheRealDonJohn69/Aurelia-Sky-Casino/releases/download/v1.0.0/Aurelia-Sky-Casino-1.0.0-r2-Windows-x64.zip) · [Installation](#install) · [Night gallery](#aurelia-after-dark) · [Release notes](https://github.com/TheRealDonJohn69/Aurelia-Sky-Casino/releases/latest) · [Report a bug](https://github.com/TheRealDonJohn69/Aurelia-Sky-Casino/issues/new)
+**[Download Quick Setup for Windows x64](https://github.com/TheRealDonJohn69/Aurelia-Sky-Casino/releases/download/v1.0.0-r2/Aurelia-Quick-Setup-1.0.0.zip)** · [Installation](#install) · [Night gallery](#aurelia-after-dark) · [Release notes](https://github.com/TheRealDonJohn69/Aurelia-Sky-Casino/releases/latest) · [Report a bug](https://github.com/TheRealDonJohn69/Aurelia-Sky-Casino/issues/new)
 
 ![The ivory and teal Aurelia twin airship with a bow helipad, pool and two decks](Airship.png)
 
@@ -39,11 +39,24 @@ Land on the bow, cross the pool bridge and take a seat at one of four tables. Fo
 
 This independent mod is for **single-player story mode**. It can change your character's cash balance. Back up your save on solid ground before testing. The **Practice** balance uses separate chips if the wallet cannot be verified. No real money is involved.
 
-**First release support** covers Windows x64, VODKA 0.8.1, game build 1.0.2.1, .NET Framework 4.8 and Python 3.10 or later. Start with a separate, clean runner folder. Setup checks exact file hashes and refuses incompatible or occupied paths.
+**Requirements** — Windows x64, [VODKA 0.8.1](https://github.com/skuza-oss/vodka), GTA VI build 1.0.2.1, .NET Framework 4.8, [Python 3.10 or later](https://www.python.org/downloads/windows/) and 2 GB of free space.
 
 ### Install
 
-1. Download **Aurelia-Sky-Casino-1.0.0-r2-Windows-x64.zip** from [Releases](https://github.com/TheRealDonJohn69/Aurelia-Sky-Casino/releases/latest). Extract the entire folder outside VODKA and the game directory.
+**Already playing Aurelia 1.0.0?** No update is needed. Quick Setup is for first-time installs.
+
+Start with a clean VODKA runner, enable native mods, keep the default `mods` folder and exit the game.
+
+1. **Get the installer.** [Download Quick Setup](https://github.com/TheRealDonJohn69/Aurelia-Sky-Casino/releases/download/v1.0.0-r2/Aurelia-Quick-Setup-1.0.0.zip). Right-click the ZIP and choose **Extract All** outside the VODKA and game folders.
+2. **Run Install Aurelia.cmd** from the extracted folder. Drag the folder containing `vodka.exe` into the prompt or paste its path. Confirm the game folder or enter the folder containing `levels.rpf`.
+3. **Type `INSTALL`** after checking the paths. When setup finishes, launch **Story Mode** through VODKA.
+
+Quick Setup verifies the Aurelia r2 and VISE 0.7.1 downloads from GitHub (up to 131 MB). It adds missing dependencies, including ViceHook 0.20.0, and rebuilds 129 files from your local game. If a file conflicts, setup stops and leaves it in place.
+
+<details>
+<summary>Manual installation with the full Windows ZIP</summary>
+
+1. Download [Aurelia-Sky-Casino-1.0.0-r2-Windows-x64.zip](https://github.com/TheRealDonJohn69/Aurelia-Sky-Casino/releases/download/v1.0.0-r2/Aurelia-Sky-Casino-1.0.0-r2-Windows-x64.zip). Extract the entire folder outside VODKA and the game directory.
 2. Start with a clean [VODKA runner](https://github.com/skuza-oss/vodka). Enable native mods, keep the standard `mods` folder and exit the game.
 3. Copy the five files marked **VISE** below from the [VISE 0.7.1 Windows x64 Runner Bundle](https://github.com/letilav0/VISE/releases/tag/v0.7.1). Keep the subfolders.
 4. From the Aurelia ZIP, copy `prerequisites/mods/ViceHook.dll` into the runner’s `mods` folder. This is the exact ViceHook 0.20.0 build Aurelia uses. Keep just one copy under `mods`.
@@ -66,7 +79,13 @@ VODKA/
 
 Setup checks the exact files above. If you already have a different loader or configuration, use a separate runner folder to preserve your existing setup.
 
+</details>
+
+The [full Windows ZIP](https://github.com/TheRealDonJohn69/Aurelia-Sky-Casino/releases/download/v1.0.0-r2/Aurelia-Sky-Casino-1.0.0-r2-Windows-x64.zip) includes the license notices, installation guide and `Meridian-files.json` manifest.
+
 ## Playing
+
+Fly toward the pink **Vice City Casino** marker at **2565, 390, 165**. Wait for the deck to load before landing and check for both ladders before diving in.
 
 - **E** or **D-pad right** sits down and gets up. Confirming an exit during a live hand can forfeit your bet. Let the wheel stop before leaving.
 - **Left / Right** chooses an action. **Enter** or **A** confirms. **V** switches camera. **Tab** changes the card display.
@@ -84,4 +103,4 @@ To remove the mod, save on solid ground, exit the game and move the three Meridi
 
 If something fails, [open an issue](https://github.com/TheRealDonJohn69/Aurelia-Sky-Casino/issues/new) with your game, VODKA, VISE and ViceHook versions, the first error and how to reproduce it. Please redact local paths and keep game archives, saves and full logs private.
 
-The package includes original music and local reconstruction data. Supply your own game, VODKA and VISE. Credits and license notices are in the download. This is an independent fan project with no affiliation to Rockstar Games, Take-Two, VODKA, VISE or ViceHook.
+The package includes original music and local reconstruction data. Supply your own game and VODKA. Credits and license notices are in the full Windows ZIP. This is an independent fan project with no affiliation to Rockstar Games, Take-Two, VODKA, VISE or ViceHook.
