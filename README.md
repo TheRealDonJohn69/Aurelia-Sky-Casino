@@ -1,8 +1,8 @@
 # Aurelia Sky Casino
 
-**A twin-airship casino over Vice City** · GTA VI story mode · VODKA on Windows x64
+**A twin-airship casino over Vice City** · GTA VI story mode · VODKA and VODKA Continued on Windows x64
 
-**[Download Quick Setup for Windows x64](https://github.com/TheRealDonJohn69/Aurelia-Sky-Casino/releases/download/v1.0.0-r2/Aurelia-Quick-Setup-1.0.0.zip)** · [Installation](#install) · [Night gallery](#aurelia-after-dark) · [Release notes](https://github.com/TheRealDonJohn69/Aurelia-Sky-Casino/releases/latest) · [Report a bug](https://github.com/TheRealDonJohn69/Aurelia-Sky-Casino/issues/new)
+**[Quick Setup for original VODKA](https://github.com/TheRealDonJohn69/Aurelia-Sky-Casino/releases/download/v1.0.0-r2/Aurelia-Quick-Setup-1.0.0.zip)** · **[Continued upgrade for existing installs](#vodka-continued)** · [Night gallery](#aurelia-after-dark) · [Report a bug](https://github.com/TheRealDonJohn69/Aurelia-Sky-Casino/issues/new)
 
 ![The ivory and teal Aurelia twin airship with a bow helipad, pool and two decks](Airship.png)
 
@@ -39,11 +39,22 @@ Land on the bow, cross the pool bridge and take a seat at one of four tables. Fo
 
 This independent mod is for **single-player story mode**. It can change your character's cash balance. Back up your save on solid ground before testing. The **Practice** balance uses separate chips if the wallet cannot be verified. No real money is involved.
 
-**Requirements** — Windows x64, [VODKA 0.8.1](https://github.com/skuza-oss/vodka), GTA VI build 1.0.2.1, .NET Framework 4.8, [Python 3.10 or later](https://www.python.org/downloads/windows/) and 2 GB of free space.
+**Requirements** — Windows x64, GTA VI build 1.0.2.1, .NET Framework 4.8, [Python 3.10 or later](https://www.python.org/downloads/windows/) and 2 GB of free space. Quick Setup expects the original `vodka.exe`. The optional upgrade works with a complete Aurelia 1.0.0 installation.
+
+## VODKA Continued
+
+[Aurelia 1.0.1 for existing installs](https://github.com/TheRealDonJohn69/Aurelia-Sky-Casino/releases/tag/v1.0.1) adds support for ViceHook 0.33.0. It keeps the original airship, casino and water assets. The game still uses the **Meridian** filenames.
+
+1. Close the game and both launchers. Keep the original setup as a backup. Start with a separate [VODKA Continued 1.0.2](https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/tag/vodka-continued-1.0.2) folder. If you already copied a complete Aurelia installation there, skip to step 3.
+2. Copy the VISE files and configuration shown in the [file list](#install), `mods/Meridian.asi`, `plugins/MeridianCashier.asi`, `plugins/MeridianWater.asi`, `mods/Meridian`, and the 129 Aurelia files under `mods/stream` with their subfolders. Include `mods/MeridianAudio` if you have custom music. Keep one compatible `mods/ViceHook.dll` (0.20.0 or 0.33.0). Preserve the **VISE 0.7.1** copy of `xinput1_4.dll`. Stop if files from another mod conflict. Leave the executables, saves and cache separate.
+3. Extract the [1.0.1 upgrade ZIP](https://github.com/TheRealDonJohn69/Aurelia-Sky-Casino/releases/download/v1.0.1/Aurelia-Continued-1.0.1-Windows-x64.zip) outside the game. Follow the included guide and choose the folder containing `vodka-continued.exe`. The upgrade verifies the existing installation before applying the signed patch.
+4. Enable native mods and keep the standard `mods` folder. Start Story Mode. Look for `[Meridian] Native session ready` in `mods/ViceHook.log`. If the marker appears but the deck is missing, check `vise.log` for 129 stream assets and three loaded plugins. Stay off the deck until it finishes loading.
+
+Keep the updater on **notify** in Continued. The original helper cannot detect a running Continued game. Close both launchers and the game before updating. This optional release leaves the automatic update feed on the full 1.0.0 release.
 
 ### Install
 
-**Already playing Aurelia 1.0.0?** No update is needed. Quick Setup is for first-time installs.
+**Original VODKA** · Quick Setup is for a first-time installation. Existing 1.0.0 players can keep their setup or use the [optional upgrade](#vodka-continued) for ViceHook 0.33.0.
 
 Start with a clean VODKA runner, enable native mods, keep the default `mods` folder and exit the game.
 
